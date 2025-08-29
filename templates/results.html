@@ -1,0 +1,140 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Screening Result</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f6f9;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+      }
+      .container {
+        background: #fff;
+        padding: 30px 40px;
+        border-radius: 30px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        width: 760px;
+      }
+      h2 {
+        margin: 0 0 20px;
+        color: #333;
+        text-align: center;
+      }
+      .row {
+        display: flex;
+        gap: 16px;
+        flex-wrap: wrap;
+        margin-bottom: 16px;
+      }
+      .card {
+        flex: 1 1 220px;
+        background: #fafafa;
+        border: 1px solid #eee;
+        border-radius: 14px;
+        padding: 16px;
+      }
+      .label {
+        display: block;
+        font-size: 12px;
+        color: #666;
+        letter-spacing: .04em;
+        text-transform: uppercase;
+        margin-bottom: 6px;
+      }
+      .value {
+        font-size: 20px;
+        color: #111;
+        font-weight: bold;
+      }
+      .badge {
+        display: inline-block;
+        padding: 6px 12px;
+        border-radius: 999px;
+        font-size: 14px;
+        font-weight: 600;
+        border: 1px solid #ddd;
+      }
+      /* Decision color states */
+      .pass { background: #e8f7ef; color: #0f7a3b; border-color: #cfeede; }
+      .reject { background: #fdecec; color: #b41f1f; border-color: #f8d2d2; }
+      .trial { background: #fff5e6; color: #a66300; border-color: #ffe1b3; }
+
+      .section-title {
+        margin: 22px 0 10px;
+        color: #333;
+        font-size: 16px;
+      }
+      .mono {
+        white-space: pre-wrap;
+        max-height: 400px;
+        overflow: auto;
+        background: #f9fafb;
+        border: 1px solid #eee;
+        border-radius: 12px;
+        padding: 14px;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        font-size: 13px;
+        color: #222;
+      }
+      .actions {
+        display: flex;
+        justify-content: center;
+        margin-top: 18px;
+      }
+      .btn {
+        padding: 12px 24px;
+        background: #000;
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        text-decoration: none;
+        font-size: 16px;
+      }
+      .btn:hover { background: grey; }
+      /* Small helper for muted text when match is missing */
+      .muted { color: #888; }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Screening Result</h2>
+
+      <div class="row">
+        <div class="card" style="flex:1 1 100%;">
+          <span class="label">Decision</span>
+          <span
+            class="badge
+              {% if decision|lower == 'pass' %}pass
+              {% elif decision|lower == 'reject' %}reject
+              {% else %}trial{% endif %}">
+            {{ decision }}
+          </span>
+        </div>
+
+        <div class="card">
+          <span class="label">Fit score</span>
+          <div class="value">{{ prob }}%</div>
+        </div>
+
+        <div class="card">
+          <span class="label">Job match</span>
+          {% if match_pct is not none %}
+            <div class="value">{{ match_pct }}%</div>
+          {% else %}
+            <div class="value muted">—</div>
+          {% endif %}
+        </div>
+      </div>
+
+      <div class="actions">
+        <a class="btn" href="/">Back</a>
+      </div>
+    </div>
+  </body>
+</html>
+

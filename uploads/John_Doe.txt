@@ -1,0 +1,54 @@
+
+**John Doe**
+Email: [johndoe@email.com](mailto:johndoe@email.com) | Phone: +1 123 456 7890 | LinkedIn: linkedin.com/in/johndoe | GitHub: github.com/johndoe
+
+---
+
+**Professional Summary**
+Experienced Software Engineer specializing in Rust and Web3 development. Proficient in building blockchain-based applications, smart contracts, and decentralized systems. Strong knowledge of full-stack development and secure, scalable architecture.
+
+---
+
+**Skills**
+
+* Programming Languages: Rust, JavaScript, TypeScript, Python
+* Web3: Ethereum, Solana, Substrate, Smart Contract Development
+* Frameworks & Tools: Actix, Rocket, Node.js, Truffle, Hardhat
+* Database & Storage: PostgreSQL, MongoDB, IPFS
+* DevOps: Docker, Git, CI/CD pipelines
+* Other: Cryptography, Blockchain Security, Tokenomics, Solidity
+
+---
+
+**Professional Experience**
+
+**Software Engineer – Blockchain Team**
+**FinTech Solutions, New York, NY** | Jan 2022 – Present
+
+* Developed and deployed decentralized applications (dApps) using Rust and Substrate.
+* Built secure smart contracts for token issuance, staking, and NFT marketplaces.
+* Optimized blockchain transaction processing and improved performance by 30%.
+* Collaborated with frontend engineers to integrate Web3 features into web apps.
+
+**Backend Developer – Rust & Web3**
+**Crypto Labs, Remote** | Jun 2020 – Dec 2021
+
+* Designed blockchain-based APIs in Rust for cross-chain interoperability.
+* Implemented cryptographic algorithms and consensus mechanisms.
+* Automated deployment of decentralized services with Docker and Kubernetes.
+
+---
+
+**Education**
+B.Sc. in Computer Science | University of Technology, 2018 – 2022
+
+---
+
+**Projects**
+
+* **NFT Marketplace:** Full-stack NFT platform on Solana blockchain with Rust smart contracts.
+* **Token Staking Platform:** Built a staking smart contract system with automated rewards calculation.
+* **Decentralized Voting App:** Secure voting dApp leveraging Substrate blockchain and Rust.
+
+---
+
